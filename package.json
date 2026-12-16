@@ -1,0 +1,23 @@
+{
+  "name": "cancelaram-o-fim-do-mundo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "generate:raw": "node scripts/generate-raw-context.js",
+    "predev": "npm run generate:raw",
+    "dev": "next dev",
+    "prebuild": "npm run generate:raw",
+    "build": "next build",
+    "prestart": "npm run generate:raw",
+    "start": "next start"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.12",
+    "next": "^16.5.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanitize-html": "^2.18.2"
+  }
+}
