@@ -25,7 +25,7 @@ export default function HomePage() {
           </p>
         </section>
 
-        <section className="feed-section" aria-labelledby="feed-title">
+        <section className="feed-section" aria-label="Publicações">
           <Feed posts={posts} errors={errors} />
         </section>
       </main>

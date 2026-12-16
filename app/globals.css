@@ -112,34 +112,22 @@ select {
   margin: 0 auto;
 }
 
-.feed-heading {
+.feed-toolbar {
   display: flex;
-  justify-content: space-between;
-  align-items: end;
-  gap: 24px;
+  justify-content: center;
   padding-bottom: 22px;
   border-bottom: 1px solid var(--line);
-}
-
-.feed-heading .eyebrow {
-  margin-bottom: 7px;
-}
-
-.feed-heading h2 {
-  margin: 0;
-  font-family: var(--serif);
-  font-size: 29px;
-  font-weight: 500;
-  letter-spacing: -0.035em;
 }
 
 .sort-control {
   display: grid;
   gap: 7px;
+  justify-items: center;
 }
 
 .sort-control select {
   min-height: 38px;
+  min-width: 220px;
   padding: 0 30px 0 10px;
   border: 1px solid var(--line);
   border-radius: 2px;
@@ -316,19 +304,6 @@ select {
 
   .intro {
     padding: 76px 0 86px;
-  }
-
-  .feed-heading {
-    align-items: start;
-    flex-direction: column;
-  }
-
-  .sort-control {
-    width: 100%;
-  }
-
-  .sort-control select {
-    width: 100%;
   }
 
   .site-footer {

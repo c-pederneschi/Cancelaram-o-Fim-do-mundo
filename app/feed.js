@@ -17,11 +17,7 @@ export default function Feed({ posts, errors }) {
 
   return (
     <>
-      <div className="feed-heading">
-        <div>
-          <p className="eyebrow">Publicações</p>
-          <h2 id="feed-title">O que aconteceu</h2>
-        </div>
+      <div className="feed-toolbar">
         <label className="sort-control" htmlFor="sort-order">
           <span>Ordenar por</span>
           <select
