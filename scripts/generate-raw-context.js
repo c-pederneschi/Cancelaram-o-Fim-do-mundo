@@ -41,7 +41,7 @@ const sections = [
   '',
   '## Instruções para a IA',
   '',
-  'Leia todo este arquivo antes de continuar. Os posts são o histórico da narrativa; os arquivos de canon são a fonte definitiva dos fatos. Preserve o cânone e não invente fatos importantes. Se houver contradições ou faltar uma decisão necessária, pergunte ao usuário.',
+  'Leia todo este arquivo antes de continuar. Os posts são o histórico da narrativa; os arquivos de canon são a fonte definitiva dos fatos. Cada frase do cânone registra um fato importante ou uma descrição simples e deve ser verdadeira, exceto quando um personagem mente deliberadamente de forma clara; uma mentira não altera o cânone. Use esses fatos para moldar e desenvolver a personalidade dos personagens. Preserve o cânone e não invente fatos importantes. Se houver contradições ou faltar uma decisão necessária, pergunte ao usuário.',
   '',
   'Se não puder editar o repositório, entregue o post completo em Markdown, pronto para ser salvo em `posts/<nome>.md`, e não afirme que criou ou publicou um arquivo. Após criar ou editar arquivos Markdown em `posts/` ou `canon/`, atualize este bundle com `npm run generate:raw`.',
   '',

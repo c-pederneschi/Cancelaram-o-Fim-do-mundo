@@ -4,7 +4,7 @@ Este arquivo é gerado automaticamente. Ele reúne as instruções do projeto, a
 
 ## Instruções para a IA
 
-Leia todo este arquivo antes de continuar. Os posts são o histórico da narrativa; os arquivos de canon são a fonte definitiva dos fatos. Preserve o cânone e não invente fatos importantes. Se houver contradições ou faltar uma decisão necessária, pergunte ao usuário.
+Leia todo este arquivo antes de continuar. Os posts são o histórico da narrativa; os arquivos de canon são a fonte definitiva dos fatos. Cada frase do cânone registra um fato importante ou uma descrição simples e deve ser verdadeira, exceto quando um personagem mente deliberadamente de forma clara; uma mentira não altera o cânone. Use esses fatos para moldar e desenvolver a personalidade dos personagens. Preserve o cânone e não invente fatos importantes. Se houver contradições ou faltar uma decisão necessária, pergunte ao usuário.
 
 Se não puder editar o repositório, entregue o post completo em Markdown, pronto para ser salvo em `posts/<nome>.md`, e não afirme que criou ou publicou um arquivo. Após criar ou editar arquivos Markdown em `posts/` ou `canon/`, atualize este bundle com `npm run generate:raw`.
 
@@ -85,6 +85,8 @@ para que a base de fatos permaneça disponível.
 
 - Antes de escrever ou revisar trechos da história, leia todos os arquivos Markdown em `canon/` e trate-os como fonte de verdade.
 - Cada fato estabelecido no cânone deve continuar verdadeiro em toda a história até que o usuário determine explicitamente uma mudança.
+- Escreva os arquivos de cânone com frases simples: cada frase deve registrar um fato importante ou uma descrição direta. Trate cada frase como verdade permanente na história, exceto quando um personagem estiver mentindo deliberadamente; uma mentira não altera o cânone e deve ficar clara no contexto.
+- Use os fatos do cânone para orientar a personalidade dos personagens e sua evolução ao longo da história, mantendo suas ações coerentes com essas características.
 - Nunca altere, contradiga ou complete um fato do cânone por suposição. Se houver conflito entre fatos ou faltar uma informação importante, pergunte ao usuário antes de continuar.
 - Mantenha os fatos separados por personagem em `canon/personagens/`. Registre ou altere fatos somente quando o usuário pedir ou confirmar a mudança.
 - Publicações da história ficam em `posts/`; arquivos de `canon/` são material de referência e nunca são posts do site.
@@ -96,22 +98,58 @@ para que a base de fatos permaneça disponível.
 ## Arquivo: `posts/introducao.md`
 
 ---
-title: "Introdução: depois do fim"
+title: "Introdução: Thomas"
 created: "2026-12-16T06:43:28Z"
-updated: "2026-12-16T06:43:28Z"
+updated: "2026-12-16T07:28:34Z"
 ---
 
-O fim do mundo foi cancelado.
+Thomas é um jovem adulto de aparência comum: tem porte magro, pele morena média,
+cabelo castanho-escuro ondulado e olhos castanhos. Veste roupas comuns. Nenhuma
+marca visível revela os poderes de um deus que recebeu — ou o destino que carrega:
+acabar com o mundo como o conhecemos.
 
-A frase é simples. Tudo o que vem depois dela, não.
+No futuro que deveria acontecer, sua mãe — sua única família — morre em seus braços
+depois que um policial atira nela acidentalmente durante uma abordagem. Thomas surta.
+O apocalipse começa.
 
-O que muda quando o fim deixa de ser uma certeza? O que as pessoas escolhem fazer
-com o tempo que não esperavam ter?
+Mas algo mudou.
 
-Esta história começa nessa pergunta. Os detalhes serão descobertos junto com cada
-novo post.
+Na linha do tempo atual, a mãe de Thomas morreu muito antes, quando ele ainda era
+criança. Ele mal teve tempo de conhecê-la. Essa perda não lhe deu o motivo que
+deveria levá-lo a destruir o mundo. O apocalipse que Thomas estava destinado a causar
+nunca aconteceu.
+
+Thomas ainda tem poderes de um deus. Ainda carrega um destino que não se cumpriu.
+Mas agora existe uma diferença: ele mal conheceu a pessoa por quem deveria destruir
+tudo.
 
 <!-- END SOURCE: posts/introducao.md -->
+
+<!-- BEGIN SOURCE: canon/personagens/thomas.md -->
+## Arquivo: `canon/personagens/thomas.md`
+
+# Thomas
+
+Thomas é um jovem adulto.
+Thomas tem porte magro.
+Thomas tem pele morena média.
+Thomas tem cabelo castanho-escuro ondulado.
+Thomas tem olhos castanhos.
+Thomas veste roupas comuns.
+Thomas não tem marcas sobrenaturais visíveis.
+Thomas recebeu poderes de um deus.
+A mãe de Thomas é sua única família.
+O destino original de Thomas é causar o apocalipse e acabar com o mundo como o conhecemos.
+Na linha do tempo original, um policial atira acidentalmente na mãe de Thomas durante uma abordagem.
+Na linha do tempo original, a mãe de Thomas morre nos braços dele.
+Na linha do tempo original, a morte da mãe faz Thomas surtar e causar o apocalipse.
+Algo muda o futuro antes que Thomas cause o apocalipse.
+Na linha do tempo alterada, a mãe de Thomas morre quando ele ainda é criança, muito antes do que estava previsto.
+Thomas mal chega a conhecer a mãe porque ela morre quando ele ainda é criança.
+Na linha do tempo alterada, a morte da mãe não dá a Thomas motivação para acabar com o mundo.
+Na linha do tempo alterada, Thomas não causa o apocalipse.
+
+<!-- END SOURCE: canon/personagens/thomas.md -->
 
 <!-- BEGIN SOURCE: canon/README.md -->
 ## Arquivo: `canon/README.md`
@@ -128,6 +166,12 @@ Crie um arquivo Markdown separado por personagem em `personagens/`, por exemplo
 `personagens/nome-do-personagem.md`. Registre ali apenas fatos confirmados pelo
 usuário. Se algum fato mudar, atualize o arquivo correspondente somente após essa
 mudança ser confirmada.
+
+Use frases simples, com um fato importante ou uma descrição direta por frase.
+Considere cada frase verdadeira durante toda a história, a menos que o personagem
+esteja mentindo deliberadamente; uma mentira deve ser clara pelo contexto e não
+altera o cânone. Esses fatos orientam a personalidade dos personagens e como ela se
+desenvolve ao longo da narrativa.
 
 Quando criar, renomear ou remover um arquivo de cânone, execute
 `npm run generate:raw` para atualizar o bundle compartilhável. A pasta inteira é
