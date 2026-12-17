@@ -39,6 +39,13 @@ Use datas ISO 8601 com fuso horário. Atualize `updated` sempre que editar o tex
 datas e permite ordenar pelas mais recentes em cada categoria. Arquivos sem título
 ou com datas inválidas mostram um aviso no feed em vez de serem ignorados.
 
+## API pública do cânone
+
+`GET /api/personagens` retorna, sem autenticação, um objeto JSON com todos os
+arquivos Markdown diretamente em `canon/personagens/`. Cada item de `personagens`
+contém `id` (o nome do arquivo sem extensão) e `canon` (uma lista de strings, uma
+por linha do conteúdo Markdown).
+
 ## Contexto raw para outras IAs
 
 `raw/CONTEXT.md` agrega as instruções do projeto, o README e todos os arquivos `.md`

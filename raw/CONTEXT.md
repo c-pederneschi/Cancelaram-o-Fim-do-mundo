@@ -56,6 +56,13 @@ Use datas ISO 8601 com fuso horário. Atualize `updated` sempre que editar o tex
 datas e permite ordenar pelas mais recentes em cada categoria. Arquivos sem título
 ou com datas inválidas mostram um aviso no feed em vez de serem ignorados.
 
+## API pública do cânone
+
+`GET /api/personagens` retorna, sem autenticação, um objeto JSON com todos os
+arquivos Markdown diretamente em `canon/personagens/`. Cada item de `personagens`
+contém `id` (o nome do arquivo sem extensão) e `canon` (uma lista de strings, uma
+por linha do conteúdo Markdown).
+
 ## Contexto raw para outras IAs
 
 `raw/CONTEXT.md` agrega as instruções do projeto, o README e todos os arquivos `.md`
@@ -99,7 +106,7 @@ para que a base de fatos permaneça disponível.
 
 ---
 title: "Introdução: Thomas"
-created: "2026-12-16T06:43:28Z"
+created: "2026-12-16T08:10:26Z"
 updated: "2026-12-16T08:10:26Z"
 ---
 
@@ -122,8 +129,7 @@ No orfanato, conheceu Lia, outra criança da mesma idade, quieta e tímida. Com 
 tempo, os dois se tornaram melhores amigos.
 
 No dia em que completou dezesseis anos, tomado pelo desespero, Thomas tentou tirar a
-própria vida se lançando do telhado do orfanato. Nenhum poder se manifestou durante
-a queda. O que durou apenas alguns segundos pareceu se estender por minutos, até que
+própria vida se lançando do telhado do orfanato. O que durou apenas alguns segundos pareceu se estender por minutos, até que
 tudo ficou em silêncio. Por alguns instantes, Thomas pareceu ter morrido.
 
 Quando despertou, coisas estranhas começaram a acontecer. Um pequeno ferimento se
@@ -132,9 +138,7 @@ como conseguira. Depois, ouviu uma conversa do outro lado do orfanato como se
 estivesse ao lado das pessoas.
 
 Thomas não sabia explicar o que acontecia. Apesar de tudo, não obteve respostas nem
-conseguiu apagar o vazio que sentia dentro de si. Aos poucos, começou a perceber que
-a cura, a força e a audição extraordinárias eram poderes de um deus que carregava sem
-saber.
+conseguiu apagar o vazio que sentia dentro de si.
 
 <!-- END SOURCE: posts/introducao.md -->
 
@@ -149,16 +153,15 @@ Thomas tem pele morena média.
 Thomas tem cabelo castanho-escuro ondulado.
 Thomas tem olhos castanhos.
 Thomas veste roupas comuns.
-Thomas não tem marcas sobrenaturais visíveis.
-Thomas recebeu poderes de um deus.
+Thomas recebeu poderes.
 A mãe de Thomas é sua única família.
 O destino original de Thomas é causar o apocalipse e acabar com o mundo como o conhecemos.
 Na linha do tempo original, um policial atira acidentalmente na mãe de Thomas durante uma abordagem.
 Na linha do tempo original, a mãe de Thomas morre nos braços dele.
 Na linha do tempo original, a morte da mãe faz Thomas surtar e causar o apocalipse.
 Algo muda o futuro antes que Thomas cause o apocalipse.
-Na linha do tempo alterada, a mãe de Thomas morre quando ele ainda é criança, muito antes do que estava previsto.
-Thomas mal chega a conhecer a mãe porque ela morre quando ele ainda é criança.
+Na linha do tempo alterada, a mãe de Thomas morre quando ele ainda é um bebe, muito antes do que estava previsto.
+Thomas mal chega a conhecer a mãe porque ela morre quando ele ainda é um bebe.
 Na linha do tempo alterada, a morte da mãe não dá a Thomas motivação para acabar com o mundo.
 Na linha do tempo alterada, Thomas não causa o apocalipse.
 
